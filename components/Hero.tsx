@@ -33,25 +33,14 @@ export function Hero() {
               variants={fadeUp}
               className="mt-6 text-display font-medium text-balance"
             >
-              We build websites and digital systems for{' '}
-              <span className="relative inline-block">
-                <span className="relative z-10 bg-gradient-to-r from-accent-cyan to-accent-violet bg-clip-text text-transparent">
-                  modern businesses
-                </span>
-                <span
-                  aria-hidden
-                  className="absolute -inset-x-2 inset-y-1 -z-0 bg-accent-cyan/[0.08] blur-2xl"
-                />
-              </span>
-              .
+              We build websites and digital systems that earn their keep.
             </motion.h1>
 
             <motion.p
               variants={fadeUp}
               className="mx-auto mt-6 max-w-xl text-pretty text-base text-ink-muted sm:text-lg lg:mx-0"
             >
-              From websites to booking systems, dashboards and custom apps — we help
-              businesses move faster online.
+              A boutique studio based in Portugal, working with ambitious businesses across Europe.
             </motion.p>
 
             <motion.div
@@ -75,21 +64,21 @@ export function Hero() {
                   />
                 </svg>
               </a>
-              <a href="#services" className="btn-ghost">
-                View services
+              <a href="#how-we-work" className="btn-ghost">
+                See how we work
               </a>
             </motion.div>
 
             {/* Tiny credibility row */}
             <motion.div
               variants={fadeUp}
-              className="mt-12 flex items-center justify-center gap-8 text-xs font-mono uppercase tracking-widest text-ink-muted/70 lg:justify-start"
+              className="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs font-mono uppercase tracking-widest text-ink-muted/70 lg:justify-start"
             >
-              <span>Next.js</span>
+              <span>Based in Portugal</span>
               <span className="h-px w-8 bg-line" />
-              <span>TypeScript</span>
+              <span>Working across Europe</span>
               <span className="h-px w-8 bg-line" />
-              <span>Tailwind</span>
+              <span>Reply in 24 h</span>
             </motion.div>
           </div>
 

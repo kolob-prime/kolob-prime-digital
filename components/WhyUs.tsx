@@ -35,7 +35,7 @@ export function WhyUs() {
             variants={stagger}
           >
             <motion.span variants={fadeUp} className="eyebrow">
-              Why us
+              /03
             </motion.span>
             <motion.h2
               variants={fadeUp}

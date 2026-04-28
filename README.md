@@ -27,7 +27,7 @@ Typography: **Inter** (body) + **JetBrains Mono** (eyebrows, labels, technical a
 ## Performance choices
 
 - **No Spline / WebGL.** The hero "core" is a pure SVG + CSS animation — animated rings, glow halos, orbiting particles. ~0 KB of extra JS. The exact same futuristic feel without the 1.5MB+ Spline runtime.
-- **Server components by default**, client components only where motion or interactivity is needed (Navbar, Hero, Services, Work, Pricing, WhyUs, FinalCTA).
+- **Server components by default**, client components only where motion or interactivity is needed (Navbar, Hero, Services, WhatWeBuild, WhyUs, HowWeWork, FAQ, FinalCTA).
 - **`text-wrap: balance`** for headlines, **`pretty`** for body — better typography for free.
 - **`prefers-reduced-motion`** respected globally.
 - **Fonts via `next/font`** (no external requests, no FOUT).
@@ -55,16 +55,18 @@ npm start
 app/
   layout.tsx        # Fonts + metadata
   page.tsx          # Section composition
+  api/contact/route.ts   # POST → Resend email
   globals.css       # Tailwind + base styles + utilities
 components/
   Navbar.tsx        # Sticky nav, mobile menu
   Hero.tsx          # Headline, CTAs, orb
   Orb.tsx           # Pure SVG/CSS animated core
   Services.tsx      # 4 service cards
-  Work.tsx          # 3 case studies w/ SVG visuals
-  Pricing.tsx       # 4-tier pricing
+  WhatWeBuild.tsx   # Project-type cards (marketing sites, systems, tools, MVPs)
   WhyUs.tsx         # Value prop + 4-point grid
-  FinalCTA.tsx      # Closing call to action
+  HowWeWork.tsx     # Three-step process + CTA
+  FAQ.tsx           # Accordion FAQ
+  FinalCTA.tsx      # Contact form → /api/contact
   Footer.tsx        # Footer
   ui/Reveal.tsx     # Reusable scroll-reveal wrapper
 lib/
@@ -75,8 +77,8 @@ tailwind.config.ts  # Design tokens
 ## Customization
 
 - **Copy** lives inside each section component — easy to edit without touching layout code.
-- **Project visuals** (`Work.tsx`) are generated SVGs. To replace with real screenshots, swap the `<ProjectVisual />` block for a Next `<Image />` — make sure to add the dimensions and `priority` only on the first card.
-- **Email** — search `hello@kolobprime.digital` and replace.
+- **Icons** in Services / What we build are inline SVGs — swap or extend as needed without adding runtime dependencies.
+- **Contact email** — copy `.env.example` to `.env.local` and set `RESEND_API_KEY` from [Resend](https://resend.com). Production also uses `hello@kolobprime.digital` in copy and footer.
 - **Add a Spline orb later** — drop a Spline `<iframe>` or the `@splinetool/react-spline` package into `components/Orb.tsx`. Keep the current SVG as a fallback and lazy-load Spline with `next/dynamic({ ssr: false, loading: () => <SvgOrb /> })` so the page still feels instant.
 
 ## License

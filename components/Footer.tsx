@@ -1,13 +1,15 @@
 'use client';
 
+import { Logo } from '@/components/Logo';
+
 const navGroups = [
   {
     title: 'Studio',
     links: [
       { label: 'Services', href: '#services' },
-      { label: 'Work', href: '#work' },
-      { label: 'Pricing', href: '#pricing' },
+      { label: 'What we build', href: '#what-we-build' },
       { label: 'Why us', href: '#why' },
+      { label: 'How we work', href: '#how-we-work' },
     ],
   },
   {
@@ -28,19 +30,11 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-2.5">
-              <span className="relative flex h-7 w-7 items-center justify-center rounded-md border border-accent-cyan/30 bg-accent-cyan/5">
-                <span className="h-2 w-2 rounded-sm bg-accent-cyan shadow-[0_0_12px_rgba(0,229,255,0.8)]" />
-              </span>
-              <span className="text-sm font-medium tracking-tight">
-                Kolob Prime <span className="text-ink-muted">Digital</span>
-              </span>
+            <div className="flex items-center">
+              <Logo className="h-7 w-auto max-w-[min(100%,200px)] opacity-95 sm:h-8 sm:max-w-[220px]" />
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink-muted">
-              Building websites and digital systems for modern businesses.
-            </p>
-            <p className="mt-6 font-mono text-[11px] uppercase tracking-widest text-ink-muted/70">
-              Based in Portugal · Working worldwide
+              Boutique digital studio · Portugal · Working across Europe.
             </p>
           </div>
 

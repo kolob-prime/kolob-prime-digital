@@ -2,12 +2,13 @@
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
+import { Logo } from '@/components/Logo';
 
 const links = [
   { href: '#services', label: 'Services' },
-  { href: '#work', label: 'Work' },
-  { href: '#pricing', label: 'Pricing' },
+  { href: '#what-we-build', label: 'What we build' },
   { href: '#why', label: 'Why us' },
+  { href: '#how-we-work', label: 'How we work' },
 ];
 
 export function Navbar() {
@@ -33,14 +34,8 @@ export function Navbar() {
       }`}
     >
       <nav className="container-tight flex h-16 items-center justify-between">
-        <a href="#top" className="group flex items-center gap-2.5">
-          <span className="relative flex h-7 w-7 items-center justify-center rounded-md border border-accent-cyan/30 bg-accent-cyan/5">
-            <span className="absolute inset-0 rounded-md bg-accent-cyan/10 blur-md transition-all group-hover:bg-accent-cyan/20" />
-            <span className="relative h-2 w-2 rounded-sm bg-accent-cyan shadow-[0_0_12px_rgba(0,229,255,0.8)]" />
-          </span>
-          <span className="text-sm font-medium tracking-tight">
-            Kolob Prime <span className="text-ink-muted">Digital</span>
-          </span>
+        <a href="#top" className="flex shrink-0 items-center py-1 transition-opacity hover:opacity-90">
+          <Logo className="min-w-0 max-w-[min(100%,240px)] sm:max-w-[min(100%,280px)]" />
         </a>
 
         <ul className="hidden items-center gap-8 md:flex">

@@ -71,7 +71,7 @@ export function Services() {
           className="mx-auto max-w-2xl text-center"
         >
           <motion.span variants={fadeUp} className="eyebrow">
-            What we do
+            /01
           </motion.span>
           <motion.h2
             variants={fadeUp}
